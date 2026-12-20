@@ -1,0 +1,7 @@
+scenario,baseline,gap_as_published,gap_pub_low,gap_pub_high,gap_equal_undirected,gap_eq_low,gap_eq_high,gap_equal_directed,gap_dir_low,gap_dir_high,share_from_asymmetry,share_low,share_high,note
+LP-LR,CloudQC,54.36,46.04,63.02,32.3,24.04,41.38,46.52,39.1,54.36,0.405813,0.326719,0.495296,
+LP-LR,GreedyDfs,77.44,74,80.58,55.92,52.54,59.18,69.6,65.42,73.5805,0.277893,0.258113,0.298394,
+LP-LR,Random,80.2,78.54,81.76,52.96,50.92,54.86,72.36,69.26,75.2,0.339651,0.322701,0.357357,
+LP-MR,CloudQC,0,0,0,0,0,0,0,0,0,,,,undefined: gap as published has an interval that includes zero
+LP-MR,GreedyDfs,26.6,18.22,35.1605,16.88,11.34,22.8005,26.6,18.22,35.1605,0.365414,0.316895,0.41889,
+LP-MR,Random,1.12,0.82,1.44,0.36,0.2,0.54,1.12,0.82,1.44,0.678571,0.477273,0.830189,

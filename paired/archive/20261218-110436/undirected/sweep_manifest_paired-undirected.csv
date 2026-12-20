@@ -1,0 +1,8 @@
+SoftIso_paired-undirected_10n_4t_0.3p_500b_B8_Q0,2,0.58,ok
+CloudQC_paired-undirected_10n_4t_0.3p_500b_B8_Q0,2,0.82,ok
+GreedyDfs_paired-undirected_10n_4t_0.3p_500b_B8_Q0,2,0.69,ok
+Random_paired-undirected_10n_4t_0.3p_500b_B8_Q0,2,0.63,ok
+SoftIso_paired-undirected_20n_4t_0.9p_500b_B8_Q0,2,1.55,ok
+CloudQC_paired-undirected_20n_4t_0.9p_500b_B8_Q0,2,0.60,ok
+GreedyDfs_paired-undirected_20n_4t_0.9p_500b_B8_Q0,2,0.53,ok
+Random_paired-undirected_20n_4t_0.9p_500b_B8_Q0,2,0.59,ok

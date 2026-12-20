@@ -1,0 +1,7 @@
+scenario,higher,lower,ref_higher,ref_lower,paired_higher,paired_lower,mean_diff,ci_low,ci_high,p_holm,verdict
+LP-LR,SoftIso,CloudQC,97.74,47.42,98.22,65.92,32.3,24.04,41.38,1.45714e-08,holds
+LP-LR,CloudQC,GreedyDfs,47.42,19.76,65.92,42.3,23.62,14.5,32.3005,0.000171848,holds
+LP-LR,GreedyDfs,Random,19.76,18.46,42.3,45.26,-2.96,-6.4,0.52,0.0531069,not resolved
+LP-MR,SoftIso,CloudQC,100,100,100,100,0,0,0,nan,tie holds
+LP-MR,CloudQC,Random,100,98.72,100,99.64,0.36,0.2,0.54,0.001696,holds
+LP-MR,Random,GreedyDfs,98.72,78.7,99.64,83.12,16.52,10.9795,22.5005,0.000171848,holds

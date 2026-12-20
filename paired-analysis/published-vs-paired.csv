@@ -1,0 +1,9 @@
+scenario,policy,as_published,paired_undirected,diff,ci_low,ci_high
+LP-LR,SoftIso,97.74,98.22,0.48,-0.972587,1.93259
+LP-LR,CloudQC,47.42,65.92,18.5,6.18414,30.8159
+LP-LR,GreedyDfs,19.76,42.3,22.54,18.0677,27.0123
+LP-LR,Random,18.46,45.26,26.8,23.8144,29.7856
+LP-MR,SoftIso,100,100,0,0,0
+LP-MR,CloudQC,100,100,0,0,0
+LP-MR,GreedyDfs,78.7,83.12,4.42,-5.75764,14.5976
+LP-MR,Random,98.72,99.64,0.92,0.522127,1.31787

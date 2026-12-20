@@ -25,7 +25,7 @@ MAKE_FIGURES = True
 # ===================================================
 
 ROOT = Path(__file__).resolve().parent
-OUT = ROOT / "figures_new"
+OUT = ROOT / "figures"
 
 # Fixed entity -> colour, matching the existing figures. Validated with the
 # dataviz palette checker: all checks pass; the sub-3:1 contrast of three of

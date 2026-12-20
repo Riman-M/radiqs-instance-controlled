@@ -1,0 +1,7 @@
+scenario,higher,lower,ref_higher,ref_lower,paired_higher,paired_lower,mean_diff,ci_low,ci_high,p_holm,verdict
+SP-LR,SoftIso,GreedyDfs,100,99.2,100,100,0,0,0,nan,not resolved
+SP-LR,GreedyDfs,CloudQC,99.2,98.4,100,98.8,1.2,0,3.2,0.359425,not resolved
+SP-LR,CloudQC,Random,98.4,78.8,98.8,82,16.8,11.2,22.8,1.56492e-05,holds
+SP-MR,SoftIso,CloudQC,100,100,100,100,0,0,0,nan,tie holds
+SP-MR,CloudQC,GreedyDfs,100,100,100,100,0,0,0,nan,tie holds
+SP-MR,GreedyDfs,Random,100,98.8,100,100,0,0,0,nan,not resolved

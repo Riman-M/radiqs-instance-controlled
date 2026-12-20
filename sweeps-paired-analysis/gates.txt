@@ -1,0 +1,13 @@
+PASS  G1 manifest  size: 20 entries, 0 not ok with 20 episodes
+PASS  G2 pairing  size 20n_4t_0.9p_500b: 1 instance sequence(s) over 5 policies
+PASS  G2 pairing  size 20n_8t_0.9p_500b: 1 instance sequence(s) over 5 policies
+PASS  G2 pairing  size 20n_12t_0.9p_500b: 1 instance sequence(s) over 5 policies
+PASS  G2 pairing  size 20n_16t_0.9p_500b: 1 instance sequence(s) over 5 policies
+PASS  G2 episodes / G3 stamps  size: every file not listed above as FAIL
+PASS  G1 manifest  density: 24 entries, 0 not ok with 20 episodes
+PASS  G2 pairing  density 20n_4t_0.3p_500b: 1 instance sequence(s) over 6 policies
+PASS  G2 pairing  density 20n_4t_0.5p_500b: 1 instance sequence(s) over 6 policies
+PASS  G2 pairing  density 20n_4t_0.7p_500b: 1 instance sequence(s) over 6 policies
+PASS  G2 pairing  density 20n_4t_0.9p_500b: 1 instance sequence(s) over 6 policies
+PASS  G2 episodes / G3 stamps  density: every file not listed above as FAIL
+PASS  G4 repeat  size 20n_4t_0.9p_500b against density 20n_4t_0.9p_500b: 5 common policies, 0 differ outside decision_time []

@@ -1,0 +1,10 @@
+PASS  G2 manifest  undirected: 20 cells, 0 not ok with 50 episodes
+PASS  G1 pairing  undirected SP-LR: 1 instance sequence(s) over 10 policies
+PASS  G1 pairing  undirected SP-MR: 1 instance sequence(s) over 10 policies
+PASS  G2 episodes / G3 stamps  undirected: checked for every file not listed above as FAIL
+PASS  G2 manifest  directed: 20 cells, 0 not ok with 50 episodes
+PASS  G1 pairing  directed SP-LR: 1 instance sequence(s) over 10 policies
+PASS  G1 pairing  directed SP-MR: 1 instance sequence(s) over 10 policies
+PASS  G2 episodes / G3 stamps  directed: checked for every file not listed above as FAIL
+PASS  G4 models  SP-LR: qpu_types, substrate, arrivals identical in 50/50 episodes; workflows differ in 50/50
+PASS  G4 models  SP-MR: qpu_types, substrate, arrivals identical in 50/50 episodes; workflows differ in 50/50

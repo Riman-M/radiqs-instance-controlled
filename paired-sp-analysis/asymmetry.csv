@@ -1,0 +1,7 @@
+scenario,baseline,gap_as_published,gap_pub_low,gap_pub_high,gap_equal_undirected,gap_eq_low,gap_eq_high,gap_equal_directed,gap_dir_low,gap_dir_high,share_from_asymmetry,share_low,share_high,note
+SP-LR,CloudQC,2,0,5.2,1.2,0,3.2,2,0,5.2,,,,undefined: gap as published has an interval that includes zero
+SP-LR,GreedyDfs,0,0,0,0,0,0,0,0,0,,,,undefined: gap as published has an interval that includes zero
+SP-LR,Random,26,20.8,31.2,18,13.2,23.2,26,20.8,31.2,0.307692,0.122807,0.471429,
+SP-MR,CloudQC,0,0,0,0,0,0,0,0,0,,,,undefined: gap as published has an interval that includes zero
+SP-MR,GreedyDfs,0,0,0,0,0,0,0,0,0,,,,undefined: gap as published has an interval that includes zero
+SP-MR,Random,0.4,0,1.2,0,0,0,0.4,0,1.2,,,,undefined: gap as published has an interval that includes zero

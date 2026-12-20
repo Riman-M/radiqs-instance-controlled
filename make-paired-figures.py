@@ -12,12 +12,16 @@ Writes into figures/, each as .pdf with a .png preview at 400 dpi:
     fig-density-paired    density sweep, completion and decision time
     fig-parameters-paired beam width and queue weight, LP-LR and LP-MR
     fig-wait-paired       waiting time against processors used, LP-LR and LP-MR
+    fig-share-paired      SoftIso's lead as published and on equal terms
+
+The last one reads paired-analysis/asymmetry.csv, written by analyse-paired.py.
 
 Every plotted value is printed first, so it can be checked against the
 records and the analysis tables rather than read off a chart. A missing file
 or a cell with the wrong episode count stops the script with a message.
 """
 
+import csv
 import glob
 import json
 import statistics as st
@@ -307,6 +311,51 @@ def fig_wait():
     save(fig, "fig-wait-paired")
 
 
+# ===========================================================================
+# SoftIso's lead over each baseline, as published and on equal terms
+# ===========================================================================
+def fig_share():
+    path = ROOT / "paired-analysis" / "asymmetry.csv"
+    if not path.is_file():
+        fail(f"not found: {path} (run analyse-paired.py with RUN = 'lp' first)")
+    rows = {(r["scenario"], r["baseline"]): r for r in csv.DictReader(open(path))}
+    print("\n== fig-share-paired: from paired-analysis/asymmetry.csv")
+    fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.4), sharey=True)
+    for ax, scen in zip(axes, ["LP-LR", "LP-MR"]):
+        for y, base in enumerate(reversed(BASELINES)):
+            key = (scen, base)
+            if key not in rows:
+                fail(f"no row for {scen} {base} in {path}")
+            r = rows[key]
+            pub, pl, ph = float(r["gap_as_published"]), float(r["gap_pub_low"]), float(r["gap_pub_high"])
+            eq, el, eh = float(r["gap_equal_undirected"]), float(r["gap_eq_low"]), float(r["gap_eq_high"])
+            share = r["share_from_asymmetry"]
+            print(f"  {scen} {base:10s} as published {pub:6.2f} [{pl:.2f}, {ph:.2f}]"
+                  f"  equal terms {eq:6.2f} [{el:.2f}, {eh:.2f}]  share {share or 'undefined'}")
+            ax.plot([eq, pub], [y, y], color="#c3c2b7", lw=2.0, zorder=1)
+            ax.errorbar(pub, y, xerr=[[pub - pl], [ph - pub]], fmt="o", color=COLOR[base],
+                        markerfacecolor="white", markersize=6, capsize=2, zorder=3)
+            ax.errorbar(eq, y, xerr=[[eq - el], [eh - eq]], fmt="o", color=COLOR[base],
+                        markersize=6, capsize=2, zorder=3)
+            label = f"{100 * float(share):.0f}%" if share else "no gap"
+            ax.annotate(label, (max(ph, eh), y), xytext=(6, -3), textcoords="offset points",
+                        fontsize=7, color=TEXT[base])
+        ax.set_title(scen)
+        ax.set_xlabel("SoftIso's lead in completion (points)")
+        ax.set_xlim(left=-3)
+        ax.margins(x=0.15)
+    axes[0].set_yticks(range(len(BASELINES)))
+    axes[0].set_yticklabels(list(reversed(BASELINES)))
+    axes[0].set_ylim(-0.6, len(BASELINES) - 0.4)
+    from matplotlib.lines import Line2D
+    keys = [Line2D([], [], ls="none", marker="o", color=MUTED, markerfacecolor="white",
+                   label="As published"),
+            Line2D([], [], ls="none", marker="o", color=MUTED, label="Equal terms")]
+    axes[1].legend(handles=keys, loc="lower right", fontsize=7)
+    fig.tight_layout(w_pad=1.2)
+    save(fig, "fig-share-paired")
+
+
 if __name__ == "__main__":
     for d in ("paired/undirected", "paired/directed", "sweeps-paired/size", "sweeps-paired/density"):
         if not (ROOT / d).is_dir():
@@ -316,3 +365,4 @@ if __name__ == "__main__":
     fig_density()
     fig_parameters()
     fig_wait()
+    fig_share()

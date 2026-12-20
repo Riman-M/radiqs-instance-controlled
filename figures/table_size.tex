@@ -1,0 +1,41 @@
+\begin{table}[tb]
+\centering
+\caption{Workflow size at 20 QPUs, $\varrho = 0.9$, batch 500. 20 episodes per cell except the two marked $^{*}$, which are SoftIso at 5 and 1 episodes; wait time accumulates across episodes and is therefore not comparable for those two rows.}
+\label{tab:size}
+\small
+\begin{tabular}{lrrrrr}
+\hline
+Policy & $k$ & Time (s) & Compl.\ (\%) & Comm. & Wait ($10^6$) \\
+\hline
+SoftIso & 4 & 50.708 & 100.00 & 142.3 & 14.4 \\
+SoftIso$^{*}$ & 5 & 328.246 & 100.00 & 197.7 & 3.1 \\
+SoftIso$^{*}$ & 6 & 2847.832 & 100.00 & 261.9 & 0.4 \\
+\addlinespace[2pt]
+CloudQC & 4 & 1.231 & 100.00 & 251.9 & 24.6 \\
+CloudQC & 8 & 0.823 & 100.00 & 605.0 & 19.5 \\
+CloudQC & 12 & 0.682 & 50.85 & 496.2 & 4.6 \\
+CloudQC & 16 & 0.600 & 2.70 & 26.6 & 0.0 \\
+\addlinespace[2pt]
+GreedyDfs & 4 & 0.117 & 78.70 & 266.1 & 27.1 \\
+GreedyDfs & 8 & 0.049 & 21.40 & 143.5 & 1.3 \\
+GreedyDfs & 12 & 0.038 & 4.10 & 39.4 & 0.0 \\
+GreedyDfs & 16 & 0.033 & 0.85 & 2.5 & 0.0 \\
+\addlinespace[2pt]
+Random & 4 & 0.182 & 99.00 & 253.8 & 12.5 \\
+Random & 8 & 0.187 & 88.60 & 538.3 & 11.8 \\
+Random & 12 & 0.114 & 29.25 & 279.9 & 1.6 \\
+Random & 16 & 0.076 & 2.05 & 16.4 & 0.0 \\
+\addlinespace[2pt]
+BeamVNE $B$=4 & 4 & 0.677 & 100.00 & 140.0 & 10.9 \\
+BeamVNE $B$=4 & 8 & 0.834 & 100.00 & 332.6 & 10.4 \\
+BeamVNE $B$=4 & 12 & 0.945 & 100.00 & 526.3 & 12.0 \\
+BeamVNE $B$=4 & 16 & 0.941 & 99.35 & 714.8 & 11.3 \\
+\addlinespace[2pt]
+BeamVNE $B$=16 & 4 & 2.257 & 100.00 & 139.0 & 11.5 \\
+BeamVNE $B$=16 & 8 & 3.010 & 100.00 & 330.0 & 11.4 \\
+BeamVNE $B$=16 & 12 & 3.423 & 100.00 & 523.3 & 12.1 \\
+BeamVNE $B$=16 & 16 & 3.443 & 100.00 & 715.8 & 12.3 \\
+\addlinespace[2pt]
+\hline
+\end{tabular}
+\end{table}

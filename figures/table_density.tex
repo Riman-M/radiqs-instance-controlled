@@ -1,0 +1,42 @@
+\begin{table}[tb]
+\centering
+\caption{Substrate density at 20 QPUs, $k = 4$, batch 500, 20 episodes per cell.}
+\label{tab:density}
+\small
+\begin{tabular}{lrrrrr}
+\hline
+Policy & $\varrho$ & Time (s) & Compl.\ (\%) & Comm. & Wait ($10^6$) \\
+\hline
+SoftIso & 0.3 & 13.755 & 100.00 & 137.3 & 14.4 \\
+SoftIso & 0.5 & 9.692 & 100.00 & 133.0 & 14.3 \\
+SoftIso & 0.7 & 9.824 & 100.00 & 135.8 & 14.7 \\
+SoftIso & 0.9 & 50.405 & 100.00 & 142.3 & 14.4 \\
+\addlinespace[2pt]
+CloudQC & 0.3 & 1.052 & 75.30 & 195.6 & 12.8 \\
+CloudQC & 0.5 & 1.129 & 88.70 & 217.2 & 19.5 \\
+CloudQC & 0.7 & 1.175 & 97.80 & 244.8 & 22.6 \\
+CloudQC & 0.9 & 1.266 & 100.00 & 251.9 & 24.6 \\
+\addlinespace[2pt]
+GreedyDfs & 0.3 & 0.062 & 19.75 & 48.1 & 1.7 \\
+GreedyDfs & 0.5 & 0.064 & 36.80 & 102.2 & 5.9 \\
+GreedyDfs & 0.7 & 0.085 & 50.40 & 153.6 & 11.9 \\
+GreedyDfs & 0.9 & 0.121 & 78.70 & 266.1 & 27.1 \\
+\addlinespace[2pt]
+Random & 0.3 & 0.067 & 19.85 & 31.5 & 0.8 \\
+Random & 0.5 & 0.089 & 43.25 & 88.9 & 3.2 \\
+Random & 0.7 & 0.144 & 79.25 & 189.6 & 9.3 \\
+Random & 0.9 & 0.164 & 99.00 & 253.8 & 12.5 \\
+\addlinespace[2pt]
+BeamVNE $B$=4 & 0.3 & 0.399 & 99.45 & 138.9 & 11.7 \\
+BeamVNE $B$=4 & 0.5 & 0.496 & 100.00 & 135.9 & 11.1 \\
+BeamVNE $B$=4 & 0.7 & 0.574 & 100.00 & 138.5 & 11.1 \\
+BeamVNE $B$=4 & 0.9 & 0.684 & 100.00 & 140.0 & 10.9 \\
+\addlinespace[2pt]
+BeamVNE $B$=16 & 0.3 & 1.327 & 99.95 & 138.4 & 11.5 \\
+BeamVNE $B$=16 & 0.5 & 1.629 & 100.00 & 134.5 & 11.4 \\
+BeamVNE $B$=16 & 0.7 & 1.912 & 100.00 & 137.4 & 11.0 \\
+BeamVNE $B$=16 & 0.9 & 2.283 & 100.00 & 139.0 & 11.5 \\
+\addlinespace[2pt]
+\hline
+\end{tabular}
+\end{table}

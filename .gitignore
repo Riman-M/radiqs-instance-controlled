@@ -54,3 +54,14 @@ Thumbs.db
 *.csv
 *.jsonl
 *.zip
+
+# Results released with the paper
+!results_final/**
+!sweeps/**
+sweeps/stale/**
+!paired/**
+!paired-analysis/**
+!regression/**
+!qdataset/qd-generation/new/*.csv
+!natprobe_*.csv
+*.log

@@ -68,4 +68,5 @@ sweeps/stale/**
 !paired-sp-analysis/**
 !sweeps-paired/**
 sweeps-paired/stale/**
+!sweeps-paired-analysis/**
 *.log

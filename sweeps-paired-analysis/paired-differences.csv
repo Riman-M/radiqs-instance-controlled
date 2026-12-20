@@ -1,0 +1,257 @@
+sweep,axis,value,a,b,metric,role,n,n_nonzero,mean_a,mean_b,mean_diff,ci_low,ci_high,a_better,tied,a_worse,p,p_holm,holm_m,significant,note
+size,k,4,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,completion,primary,20,0,100,100,0,0,0,0,20,0,nan,nan,21,False,identical in all episodes
+size,k,4,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,wait_time,secondary,20,20,1.13549e+07,1.14426e+07,-87690.2,-209784,35237.1,7,0,13,0.881293,,,,
+size,k,4,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,communication_overhead,secondary,20,20,139.376,138.218,1.1585,0.727488,1.62903,1,0,19,0.000189012,,,,
+size,k,4,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,decision_time,secondary,20,20,0.56135,2.00826,-1.44691,-1.50701,-1.39988,20,0,0,8.85746e-05,,,,
+size,k,4,BeamVNE-B4-Q0.5,CloudQC,completion,primary,20,0,100,100,0,0,0,0,20,0,nan,nan,21,False,identical in all episodes
+size,k,4,BeamVNE-B4-Q0.5,CloudQC,wait_time,secondary,20,20,1.13549e+07,2.75499e+07,-1.6195e+07,-1.98445e+07,-1.25375e+07,20,0,0,8.85746e-05,,,,
+size,k,4,BeamVNE-B4-Q0.5,CloudQC,communication_overhead,secondary,20,20,139.376,149.073,-9.6965,-14.7286,-5.21192,15,0,5,0.00249501,,,,
+size,k,4,BeamVNE-B4-Q0.5,CloudQC,decision_time,secondary,20,20,0.56135,1.04818,-0.48683,-0.530621,-0.451399,20,0,0,8.85746e-05,,,,
+size,k,4,BeamVNE-B4-Q0.5,GreedyDfs,completion,primary,20,9,100,81.95,18.05,8.65,28.25,9,11,0,0.00763244,0.050488,21,False,
+size,k,4,BeamVNE-B4-Q0.5,GreedyDfs,wait_time,secondary,20,20,1.13549e+07,2.96676e+07,-1.83126e+07,-2.4998e+07,-1.209e+07,19,0,1,0.000120422,,,,confounded with completion
+size,k,4,BeamVNE-B4-Q0.5,GreedyDfs,communication_overhead,secondary,20,20,139.376,155.699,-16.3225,-40.8346,9.91941,11,0,9,0.331723,,,,confounded with completion
+size,k,4,BeamVNE-B4-Q0.5,GreedyDfs,decision_time,secondary,20,20,0.56135,0.07377,0.48758,0.45459,0.50814,0,0,20,8.85746e-05,,,,
+size,k,4,BeamVNE-B4-Q0.5,Random,completion,primary,20,6,100,99.6,0.4,0.15,0.7,6,14,0,0.0231409,0.0694228,21,False,
+size,k,4,BeamVNE-B4-Q0.5,Random,wait_time,secondary,20,20,1.13549e+07,1.25986e+07,-1.2437e+06,-1.79262e+06,-736362,19,0,1,0.000189012,,,,
+size,k,4,BeamVNE-B4-Q0.5,Random,communication_overhead,secondary,20,20,139.376,144.938,-5.561,-7.66802,-3.57999,19,0,1,0.000103346,,,,
+size,k,4,BeamVNE-B4-Q0.5,Random,decision_time,secondary,20,20,0.56135,0.116665,0.444685,0.436335,0.45351,0,0,20,8.84492e-05,,,,
+size,k,4,BeamVNE-B16-Q0.5,CloudQC,completion,primary,20,0,100,100,0,0,0,0,20,0,nan,nan,21,False,identical in all episodes
+size,k,4,BeamVNE-B16-Q0.5,CloudQC,wait_time,secondary,20,20,1.14426e+07,2.75499e+07,-1.61073e+07,-1.96929e+07,-1.25257e+07,20,0,0,8.85746e-05,,,,
+size,k,4,BeamVNE-B16-Q0.5,CloudQC,communication_overhead,secondary,20,20,138.218,149.073,-10.855,-16.1255,-6.16649,16,0,4,0.000779593,,,,
+size,k,4,BeamVNE-B16-Q0.5,CloudQC,decision_time,secondary,20,20,2.00826,1.04818,0.960085,0.896683,1.02599,0,0,20,8.85746e-05,,,,
+size,k,4,BeamVNE-B16-Q0.5,GreedyDfs,completion,primary,20,9,100,81.95,18.05,8.65,28.25,9,11,0,0.00763244,0.050488,21,False,
+size,k,4,BeamVNE-B16-Q0.5,GreedyDfs,wait_time,secondary,20,20,1.14426e+07,2.96676e+07,-1.8225e+07,-2.48926e+07,-1.20211e+07,19,0,1,0.000120422,,,,confounded with completion
+size,k,4,BeamVNE-B16-Q0.5,GreedyDfs,communication_overhead,secondary,20,20,138.218,155.699,-17.481,-42.0165,8.68806,11,0,9,0.331723,,,,confounded with completion
+size,k,4,BeamVNE-B16-Q0.5,GreedyDfs,decision_time,secondary,20,20,2.00826,0.07377,1.9345,1.87023,2.00383,0,0,20,8.85746e-05,,,,
+size,k,4,BeamVNE-B16-Q0.5,Random,completion,primary,20,6,100,99.6,0.4,0.15,0.7,6,14,0,0.0231409,0.0694228,21,False,
+size,k,4,BeamVNE-B16-Q0.5,Random,wait_time,secondary,20,20,1.14426e+07,1.25986e+07,-1.15601e+06,-1.63291e+06,-712599,19,0,1,0.000162856,,,,
+size,k,4,BeamVNE-B16-Q0.5,Random,communication_overhead,secondary,20,20,138.218,144.938,-6.7195,-9.13502,-4.50597,20,0,0,8.84492e-05,,,,
+size,k,4,BeamVNE-B16-Q0.5,Random,decision_time,secondary,20,20,2.00826,0.116665,1.8916,1.84123,1.95287,0,0,20,8.85746e-05,,,,
+size,k,8,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,completion,primary,20,0,100,100,0,0,0,0,20,0,nan,nan,21,False,identical in all episodes
+size,k,8,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,wait_time,secondary,20,20,1.06656e+07,1.15391e+07,-873461,-1.11567e+06,-636103,19,0,1,0.000103346,,,,
+size,k,8,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,communication_overhead,secondary,20,20,331.462,329.256,2.2065,1.07899,3.54606,2,0,18,0.000449337,,,,
+size,k,8,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,decision_time,secondary,20,20,0.725815,2.71475,-1.98894,-2.04426,-1.93799,20,0,0,8.85746e-05,,,,
+size,k,8,BeamVNE-B4-Q0.5,CloudQC,completion,primary,20,0,100,100,0,0,0,0,20,0,nan,nan,21,False,identical in all episodes
+size,k,8,BeamVNE-B4-Q0.5,CloudQC,wait_time,secondary,20,20,1.06656e+07,1.72127e+07,-6.54702e+06,-8.21431e+06,-4.89045e+06,20,0,0,8.85746e-05,,,,
+size,k,8,BeamVNE-B4-Q0.5,CloudQC,communication_overhead,secondary,20,20,331.462,365.957,-34.4945,-44.5953,-25.421,20,0,0,8.85746e-05,,,,
+size,k,8,BeamVNE-B4-Q0.5,CloudQC,decision_time,secondary,20,20,0.725815,0.68523,0.040585,-0.00276025,0.0781703,3,0,17,0.0400438,,,,
+size,k,8,BeamVNE-B4-Q0.5,GreedyDfs,completion,primary,20,20,100,47.55,52.45,43.0487,61.85,20,0,0,8.79488e-05,0.00166541,21,True,
+size,k,8,BeamVNE-B4-Q0.5,GreedyDfs,wait_time,secondary,20,20,1.06656e+07,6.69755e+06,3.96809e+06,1.81993e+06,6.42659e+06,5,0,15,0.011129,,,,confounded with completion
+size,k,8,BeamVNE-B4-Q0.5,GreedyDfs,communication_overhead,secondary,20,20,331.462,195.26,136.202,94.4905,176.608,1,0,19,0.000140134,,,,confounded with completion
+size,k,8,BeamVNE-B4-Q0.5,GreedyDfs,decision_time,secondary,20,20,0.725815,0.03988,0.685935,0.67415,0.697282,0,0,20,8.85746e-05,,,,
+size,k,8,BeamVNE-B4-Q0.5,Random,completion,primary,20,9,100,98,2,0.85,3.3,9,11,0,0.00721258,0.050488,21,False,
+size,k,8,BeamVNE-B4-Q0.5,Random,wait_time,secondary,20,20,1.06656e+07,1.35396e+07,-2.87393e+06,-3.62272e+06,-2.16306e+06,20,0,0,8.85746e-05,,,,confounded with completion
+size,k,8,BeamVNE-B4-Q0.5,Random,communication_overhead,secondary,20,20,331.462,345.35,-13.888,-20.9351,-6.54933,16,0,4,0.00282086,,,,confounded with completion
+size,k,8,BeamVNE-B4-Q0.5,Random,decision_time,secondary,20,20,0.725815,0.164495,0.56132,0.524795,0.59029,0,0,20,8.84492e-05,,,,
+size,k,8,BeamVNE-B16-Q0.5,CloudQC,completion,primary,20,0,100,100,0,0,0,0,20,0,nan,nan,21,False,identical in all episodes
+size,k,8,BeamVNE-B16-Q0.5,CloudQC,wait_time,secondary,20,20,1.15391e+07,1.72127e+07,-5.67356e+06,-7.09987e+06,-4.24775e+06,20,0,0,8.85746e-05,,,,
+size,k,8,BeamVNE-B16-Q0.5,CloudQC,communication_overhead,secondary,20,20,329.256,365.957,-36.701,-47.6135,-27.1404,20,0,0,8.85746e-05,,,,
+size,k,8,BeamVNE-B16-Q0.5,CloudQC,decision_time,secondary,20,20,2.71475,0.68523,2.02952,1.96515,2.09724,0,0,20,8.85746e-05,,,,
+size,k,8,BeamVNE-B16-Q0.5,GreedyDfs,completion,primary,20,20,100,47.55,52.45,43.0487,61.85,20,0,0,8.79488e-05,0.00166541,21,True,
+size,k,8,BeamVNE-B16-Q0.5,GreedyDfs,wait_time,secondary,20,20,1.15391e+07,6.69755e+06,4.84155e+06,2.52009e+06,7.47548e+06,5,0,15,0.0019443,,,,confounded with completion
+size,k,8,BeamVNE-B16-Q0.5,GreedyDfs,communication_overhead,secondary,20,20,329.256,195.26,133.996,91.644,174.71,1,0,19,0.000162856,,,,confounded with completion
+size,k,8,BeamVNE-B16-Q0.5,GreedyDfs,decision_time,secondary,20,20,2.71475,0.03988,2.67488,2.6148,2.73851,0,0,20,8.85746e-05,,,,
+size,k,8,BeamVNE-B16-Q0.5,Random,completion,primary,20,9,100,98,2,0.85,3.3,9,11,0,0.00721258,0.050488,21,False,
+size,k,8,BeamVNE-B16-Q0.5,Random,wait_time,secondary,20,20,1.15391e+07,1.35396e+07,-2.00046e+06,-2.52772e+06,-1.50094e+06,20,0,0,8.85746e-05,,,,confounded with completion
+size,k,8,BeamVNE-B16-Q0.5,Random,communication_overhead,secondary,20,20,329.256,345.35,-16.0945,-23.5816,-8.20486,16,0,4,0.00171302,,,,confounded with completion
+size,k,8,BeamVNE-B16-Q0.5,Random,decision_time,secondary,20,20,2.71475,0.164495,2.55026,2.48757,2.61714,0,0,20,8.85746e-05,,,,
+size,k,12,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,completion,primary,20,0,100,100,0,0,0,0,20,0,nan,nan,21,False,identical in all episodes
+size,k,12,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,wait_time,secondary,20,20,1.1182e+07,1.1264e+07,-81927,-124531,-39109.3,15,0,5,0.00573399,,,,
+size,k,12,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,communication_overhead,secondary,20,20,522.829,520.639,2.19,0.584938,3.80303,5,0,15,0.0250935,,,,
+size,k,12,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,decision_time,secondary,20,20,0.81046,3.02517,-2.21471,-2.27321,-2.15584,20,0,0,8.85746e-05,,,,
+size,k,12,BeamVNE-B4-Q0.5,CloudQC,completion,primary,20,15,100,63.3,36.7,21.95,51.85,15,5,0,0.000650024,0.00585022,21,True,
+size,k,12,BeamVNE-B4-Q0.5,CloudQC,wait_time,secondary,20,20,1.1182e+07,7.21229e+06,3.96976e+06,1.2889e+06,6.77173e+06,9,0,11,0.0793217,,,,confounded with completion
+size,k,12,BeamVNE-B4-Q0.5,CloudQC,communication_overhead,secondary,20,20,522.829,364.376,158.453,68.2686,250.89,8,0,12,0.0206334,,,,confounded with completion
+size,k,12,BeamVNE-B4-Q0.5,CloudQC,decision_time,secondary,20,20,0.81046,0.552585,0.257875,0.204684,0.310781,0,0,20,8.85746e-05,,,,
+size,k,12,BeamVNE-B4-Q0.5,GreedyDfs,completion,primary,20,20,100,18.25,81.75,75.05,87.4,20,0,0,8.76994e-05,0.00166541,21,True,
+size,k,12,BeamVNE-B4-Q0.5,GreedyDfs,wait_time,secondary,20,20,1.1182e+07,703427,1.04786e+07,7.66979e+06,1.3331e+07,0,0,20,8.85746e-05,,,,confounded with completion
+size,k,12,BeamVNE-B4-Q0.5,GreedyDfs,communication_overhead,secondary,20,20,522.829,104.212,418.617,378.135,453.354,0,0,20,8.85746e-05,,,,confounded with completion
+size,k,12,BeamVNE-B4-Q0.5,GreedyDfs,decision_time,secondary,20,20,0.81046,0.029795,0.780665,0.754694,0.814212,0,0,20,8.84492e-05,,,,
+size,k,12,BeamVNE-B4-Q0.5,Random,completion,primary,20,20,100,78.55,21.45,13.1,30.45,20,0,0,8.62145e-05,0.00166541,21,True,
+size,k,12,BeamVNE-B4-Q0.5,Random,wait_time,secondary,20,20,1.1182e+07,8.24813e+06,2.93392e+06,1.72922e+06,4.28746e+06,0,0,20,8.85746e-05,,,,confounded with completion
+size,k,12,BeamVNE-B4-Q0.5,Random,communication_overhead,secondary,20,20,522.829,436.222,86.607,37.7963,139.804,4,0,16,0.0040452,,,,confounded with completion
+size,k,12,BeamVNE-B4-Q0.5,Random,decision_time,secondary,20,20,0.81046,0.124555,0.685905,0.665039,0.71717,0,0,20,8.84492e-05,,,,
+size,k,12,BeamVNE-B16-Q0.5,CloudQC,completion,primary,20,15,100,63.3,36.7,21.95,51.85,15,5,0,0.000650024,0.00585022,21,True,
+size,k,12,BeamVNE-B16-Q0.5,CloudQC,wait_time,secondary,20,20,1.1264e+07,7.21229e+06,4.05169e+06,1.34052e+06,6.87484e+06,9,0,11,0.0793217,,,,confounded with completion
+size,k,12,BeamVNE-B16-Q0.5,CloudQC,communication_overhead,secondary,20,20,520.639,364.376,156.263,65.9354,248.498,8,0,12,0.0206334,,,,confounded with completion
+size,k,12,BeamVNE-B16-Q0.5,CloudQC,decision_time,secondary,20,20,3.02517,0.552585,2.47259,2.38716,2.55831,0,0,20,8.85746e-05,,,,
+size,k,12,BeamVNE-B16-Q0.5,GreedyDfs,completion,primary,20,20,100,18.25,81.75,75.05,87.4,20,0,0,8.76994e-05,0.00166541,21,True,
+size,k,12,BeamVNE-B16-Q0.5,GreedyDfs,wait_time,secondary,20,20,1.1264e+07,703427,1.05605e+07,7.71773e+06,1.34505e+07,0,0,20,8.85746e-05,,,,confounded with completion
+size,k,12,BeamVNE-B16-Q0.5,GreedyDfs,communication_overhead,secondary,20,20,520.639,104.212,416.427,376.21,450.943,0,0,20,8.85746e-05,,,,confounded with completion
+size,k,12,BeamVNE-B16-Q0.5,GreedyDfs,decision_time,secondary,20,20,3.02517,0.029795,2.99538,2.92647,3.06369,0,0,20,8.85746e-05,,,,
+size,k,12,BeamVNE-B16-Q0.5,Random,completion,primary,20,20,100,78.55,21.45,13.1,30.45,20,0,0,8.62145e-05,0.00166541,21,True,
+size,k,12,BeamVNE-B16-Q0.5,Random,wait_time,secondary,20,20,1.1264e+07,8.24813e+06,3.01585e+06,1.79314e+06,4.39358e+06,0,0,20,8.85746e-05,,,,confounded with completion
+size,k,12,BeamVNE-B16-Q0.5,Random,communication_overhead,secondary,20,20,520.639,436.222,84.417,35.7323,137.359,4,0,16,0.00454993,,,,confounded with completion
+size,k,12,BeamVNE-B16-Q0.5,Random,decision_time,secondary,20,20,3.02517,0.124555,2.90062,2.8391,2.96096,0,0,20,8.85746e-05,,,,
+size,k,16,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,completion,primary,20,5,99.25,99.85,-0.6,-1.5,0.15,1,15,4,0.157299,0.157299,21,False,
+size,k,16,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,wait_time,secondary,20,20,1.12744e+07,1.25192e+07,-1.24477e+06,-1.48946e+06,-988999,19,0,1,0.000103346,,,,
+size,k,16,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,communication_overhead,secondary,20,20,730.56,732.45,-1.8905,-8.7912,4.63454,10,0,10,0.82276,,,,
+size,k,16,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,decision_time,secondary,20,20,0.81976,3.07629,-2.25652,-2.31094,-2.19672,20,0,0,8.85746e-05,,,,
+size,k,16,BeamVNE-B4-Q0.5,CloudQC,completion,primary,20,20,99.25,17.55,81.7,75.55,87.15,20,0,0,8.74506e-05,0.00166541,21,True,
+size,k,16,BeamVNE-B4-Q0.5,CloudQC,wait_time,secondary,20,20,1.12744e+07,449347,1.08251e+07,7.84987e+06,1.38371e+07,0,0,20,8.85746e-05,,,,confounded with completion
+size,k,16,BeamVNE-B4-Q0.5,CloudQC,communication_overhead,secondary,20,20,730.56,128.482,602.078,549.54,649.594,0,0,20,8.85746e-05,,,,confounded with completion
+size,k,16,BeamVNE-B4-Q0.5,CloudQC,decision_time,secondary,20,20,0.81976,0.493435,0.326325,0.30842,0.344345,0,0,20,8.85746e-05,,,,
+size,k,16,BeamVNE-B4-Q0.5,GreedyDfs,completion,primary,20,20,99.25,5.85,93.4,89.95,96.25,20,0,0,8.14025e-05,0.00166541,21,True,
+size,k,16,BeamVNE-B4-Q0.5,GreedyDfs,wait_time,secondary,20,20,1.12744e+07,62815.6,1.12116e+07,8.11482e+06,1.43345e+07,0,0,20,8.85746e-05,,,,confounded with completion
+size,k,16,BeamVNE-B4-Q0.5,GreedyDfs,communication_overhead,secondary,20,20,730.56,37.4475,693.112,659.181,724.36,0,0,20,8.85746e-05,,,,confounded with completion
+size,k,16,BeamVNE-B4-Q0.5,GreedyDfs,decision_time,secondary,20,20,0.81976,0.03557,0.78419,0.753079,0.809845,0,0,20,8.85746e-05,,,,
+size,k,16,BeamVNE-B4-Q0.5,Random,completion,primary,20,20,99.25,38.05,61.2,50.7987,71.05,20,0,0,8.7824e-05,0.00166541,21,True,
+size,k,16,BeamVNE-B4-Q0.5,Random,wait_time,secondary,20,20,1.12744e+07,2.8048e+06,8.4696e+06,5.70807e+06,1.12532e+07,0,0,20,8.85746e-05,,,,confounded with completion
+size,k,16,BeamVNE-B4-Q0.5,Random,communication_overhead,secondary,20,20,730.56,279.321,451.239,365.77,530.742,0,0,20,8.85746e-05,,,,confounded with completion
+size,k,16,BeamVNE-B4-Q0.5,Random,decision_time,secondary,20,20,0.81976,0.093635,0.726125,0.714105,0.737875,0,0,20,8.85746e-05,,,,
+size,k,16,BeamVNE-B16-Q0.5,CloudQC,completion,primary,20,20,99.85,17.55,82.3,76.1,87.75,20,0,0,8.65839e-05,0.00166541,21,True,
+size,k,16,BeamVNE-B16-Q0.5,CloudQC,wait_time,secondary,20,20,1.25192e+07,449347,1.20698e+07,8.88208e+06,1.52678e+07,0,0,20,8.85746e-05,,,,confounded with completion
+size,k,16,BeamVNE-B16-Q0.5,CloudQC,communication_overhead,secondary,20,20,732.45,128.482,603.969,551.449,650.725,0,0,20,8.85746e-05,,,,confounded with completion
+size,k,16,BeamVNE-B16-Q0.5,CloudQC,decision_time,secondary,20,20,3.07629,0.493435,2.58285,2.50784,2.65231,0,0,20,8.85746e-05,,,,
+size,k,16,BeamVNE-B16-Q0.5,GreedyDfs,completion,primary,20,20,99.85,5.85,94,90.5,96.85,20,0,0,7.93052e-05,0.00166541,21,True,
+size,k,16,BeamVNE-B16-Q0.5,GreedyDfs,wait_time,secondary,20,20,1.25192e+07,62815.6,1.24564e+07,9.1505e+06,1.57979e+07,0,0,20,8.85746e-05,,,,confounded with completion
+size,k,16,BeamVNE-B16-Q0.5,GreedyDfs,communication_overhead,secondary,20,20,732.45,37.4475,695.002,661.712,724.696,0,0,20,8.85746e-05,,,,confounded with completion
+size,k,16,BeamVNE-B16-Q0.5,GreedyDfs,decision_time,secondary,20,20,3.07629,0.03557,3.04071,2.96473,3.11168,0,0,20,8.85746e-05,,,,
+size,k,16,BeamVNE-B16-Q0.5,Random,completion,primary,20,20,99.85,38.05,61.8,51.1,71.9,20,0,0,8.79488e-05,0.00166541,21,True,
+size,k,16,BeamVNE-B16-Q0.5,Random,wait_time,secondary,20,20,1.25192e+07,2.8048e+06,9.71437e+06,6.72726e+06,1.26855e+07,0,0,20,8.85746e-05,,,,confounded with completion
+size,k,16,BeamVNE-B16-Q0.5,Random,communication_overhead,secondary,20,20,732.45,279.321,453.129,366.611,534.146,0,0,20,8.85746e-05,,,,confounded with completion
+size,k,16,BeamVNE-B16-Q0.5,Random,decision_time,secondary,20,20,3.07629,0.093635,2.98265,2.913,3.04575,0,0,20,8.85746e-05,,,,
+density,p,0.3,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,completion,primary,20,13,99,99.85,-0.85,-1.2,-0.5,0,7,13,0.000795648,0.0103434,25,True,
+density,p,0.3,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,wait_time,secondary,20,20,1.12542e+07,1.12137e+07,40517.2,-75272.5,150360,8,0,12,0.433048,,,,
+density,p,0.3,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,communication_overhead,secondary,20,20,138.379,139.398,-1.019,-2.39601,0.278025,10,0,10,0.1454,,,,
+density,p,0.3,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,decision_time,secondary,20,20,0.35227,1.13423,-0.781965,-0.810781,-0.745695,20,0,0,8.84492e-05,,,,
+density,p,0.3,BeamVNE-B4-Q0.5,CloudQC,completion,primary,20,16,99,92.05,6.95,1.8,15.15,12,4,4,0.00663077,0.0663077,25,False,
+density,p,0.3,BeamVNE-B4-Q0.5,CloudQC,wait_time,secondary,20,20,1.12542e+07,1.99802e+07,-8.726e+06,-1.14565e+07,-5.74317e+06,19,0,1,0.000390231,,,,confounded with completion
+density,p,0.3,BeamVNE-B4-Q0.5,CloudQC,communication_overhead,secondary,20,20,138.379,134.031,4.348,-6.2711,18.7566,9,0,11,1,,,,confounded with completion
+density,p,0.3,BeamVNE-B4-Q0.5,CloudQC,decision_time,secondary,20,20,0.35227,0.764285,-0.412015,-0.532665,-0.318525,20,0,0,8.85746e-05,,,,
+density,p,0.3,BeamVNE-B4-Q0.5,GreedyDfs,completion,primary,20,20,99,41.3,57.7,52.85,61.85,20,0,0,8.70784e-05,0.00210661,25,True,
+density,p,0.3,BeamVNE-B4-Q0.5,GreedyDfs,wait_time,secondary,20,20,1.12542e+07,8.53403e+06,2.72021e+06,1.42922e+06,4.04398e+06,5,0,15,0.0019443,,,,confounded with completion
+density,p,0.3,BeamVNE-B4-Q0.5,GreedyDfs,communication_overhead,secondary,20,20,138.379,45.7425,92.637,81.7415,101.921,0,0,20,8.85746e-05,,,,confounded with completion
+density,p,0.3,BeamVNE-B4-Q0.5,GreedyDfs,decision_time,secondary,20,20,0.35227,0.033005,0.319265,0.292955,0.355165,0,0,20,8.85746e-05,,,,
+density,p,0.3,BeamVNE-B4-Q0.5,Random,completion,primary,20,20,99,46.35,52.65,50.2,55,20,0,0,8.72023e-05,0.00210661,25,True,
+density,p,0.3,BeamVNE-B4-Q0.5,Random,wait_time,secondary,20,20,1.12542e+07,3.56075e+06,7.6935e+06,5.53358e+06,9.88161e+06,0,0,20,8.85746e-05,,,,confounded with completion
+density,p,0.3,BeamVNE-B4-Q0.5,Random,communication_overhead,secondary,20,20,138.379,41.463,96.9165,92.8275,100.676,0,0,20,8.85746e-05,,,,confounded with completion
+density,p,0.3,BeamVNE-B4-Q0.5,Random,decision_time,secondary,20,20,0.35227,0.056305,0.295965,0.269435,0.332158,0,0,20,8.85746e-05,,,,
+density,p,0.3,BeamVNE-B4-Q0.5,SoftIso,completion,primary,20,13,99,100,-1,-1.4,-0.6,0,7,13,0.00107596,0.0129116,25,True,
+density,p,0.3,BeamVNE-B4-Q0.5,SoftIso,wait_time,secondary,20,20,1.12542e+07,1.35173e+07,-2.26304e+06,-2.94389e+06,-1.60128e+06,20,0,0,8.85746e-05,,,,confounded with completion; SoftIso value conditional on PYTHONHASHSEED=0
+density,p,0.3,BeamVNE-B4-Q0.5,SoftIso,communication_overhead,secondary,20,20,138.379,137.672,0.7075,-1.29413,2.72514,10,0,10,0.550292,,,,confounded with completion
+density,p,0.3,BeamVNE-B4-Q0.5,SoftIso,decision_time,secondary,20,20,0.35227,12.2468,-11.8946,-12.1325,-11.6528,20,0,0,8.85746e-05,,,,
+density,p,0.3,BeamVNE-B16-Q0.5,CloudQC,completion,primary,20,12,99.85,92.05,7.8,2.45,16.25,12,8,0,0.00216583,0.0238242,25,True,
+density,p,0.3,BeamVNE-B16-Q0.5,CloudQC,wait_time,secondary,20,20,1.12137e+07,1.99802e+07,-8.76652e+06,-1.15561e+07,-5.71164e+06,19,0,1,0.000449337,,,,confounded with completion
+density,p,0.3,BeamVNE-B16-Q0.5,CloudQC,communication_overhead,secondary,20,20,139.398,134.031,5.367,-6.18054,20.8443,8,0,12,0.910825,,,,confounded with completion
+density,p,0.3,BeamVNE-B16-Q0.5,CloudQC,decision_time,secondary,20,20,1.13423,0.764285,0.36995,0.264249,0.445239,1,0,19,0.00068061,,,,
+density,p,0.3,BeamVNE-B16-Q0.5,GreedyDfs,completion,primary,20,20,99.85,41.3,58.55,53.65,62.7,20,0,0,8.7824e-05,0.00210661,25,True,
+density,p,0.3,BeamVNE-B16-Q0.5,GreedyDfs,wait_time,secondary,20,20,1.12137e+07,8.53403e+06,2.6797e+06,1.40652e+06,3.9977e+06,4,0,16,0.00220394,,,,confounded with completion
+density,p,0.3,BeamVNE-B16-Q0.5,GreedyDfs,communication_overhead,secondary,20,20,139.398,45.7425,93.656,82.3809,103.275,0,0,20,8.85746e-05,,,,confounded with completion
+density,p,0.3,BeamVNE-B16-Q0.5,GreedyDfs,decision_time,secondary,20,20,1.13423,0.033005,1.10123,1.08284,1.11818,0,0,20,8.85746e-05,,,,
+density,p,0.3,BeamVNE-B16-Q0.5,Random,completion,primary,20,20,99.85,46.35,53.5,50.85,56.05,20,0,0,8.76994e-05,0.00210661,25,True,
+density,p,0.3,BeamVNE-B16-Q0.5,Random,wait_time,secondary,20,20,1.12137e+07,3.56075e+06,7.65298e+06,5.5247e+06,9.82539e+06,0,0,20,8.85746e-05,,,,confounded with completion
+density,p,0.3,BeamVNE-B16-Q0.5,Random,communication_overhead,secondary,20,20,139.398,41.463,97.9355,93.4997,102.303,0,0,20,8.85746e-05,,,,confounded with completion
+density,p,0.3,BeamVNE-B16-Q0.5,Random,decision_time,secondary,20,20,1.13423,0.056305,1.07793,1.05953,1.09522,0,0,20,8.85746e-05,,,,
+density,p,0.3,BeamVNE-B16-Q0.5,SoftIso,completion,primary,20,3,99.85,100,-0.15,-0.3,0,0,17,3,0.0832645,0.249794,25,False,
+density,p,0.3,BeamVNE-B16-Q0.5,SoftIso,wait_time,secondary,20,20,1.12137e+07,1.35173e+07,-2.30356e+06,-2.98994e+06,-1.64262e+06,20,0,0,8.85746e-05,,,,SoftIso value conditional on PYTHONHASHSEED=0
+density,p,0.3,BeamVNE-B16-Q0.5,SoftIso,communication_overhead,secondary,20,20,139.398,137.672,1.7265,0.555462,2.89351,3,0,17,0.0089676,,,,
+density,p,0.3,BeamVNE-B16-Q0.5,SoftIso,decision_time,secondary,20,20,1.13423,12.2468,-11.1126,-11.3532,-10.8667,20,0,0,8.85746e-05,,,,
+density,p,0.5,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,completion,primary,20,0,100,100,0,0,0,0,20,0,nan,nan,25,False,identical in all episodes
+density,p,0.5,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,wait_time,secondary,20,20,1.10893e+07,1.1463e+07,-373693,-405745,-327967,20,0,0,8.85746e-05,,,,
+density,p,0.5,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,communication_overhead,secondary,20,20,139.876,138.54,1.3355,0.987,1.69901,1,0,19,0.000103346,,,,
+density,p,0.5,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,decision_time,secondary,20,20,0.411815,1.42153,-1.00972,-1.04695,-0.981159,20,0,0,8.85746e-05,,,,
+density,p,0.5,BeamVNE-B4-Q0.5,CloudQC,completion,primary,20,5,100,97.75,2.25,0.5,4.55,5,15,0,0.0431144,0.215572,25,False,
+density,p,0.5,BeamVNE-B4-Q0.5,CloudQC,wait_time,secondary,20,20,1.10893e+07,2.12682e+07,-1.0179e+07,-1.28545e+07,-7.57503e+06,20,0,0,8.85746e-05,,,,confounded with completion
+density,p,0.5,BeamVNE-B4-Q0.5,CloudQC,communication_overhead,secondary,20,20,139.876,147.321,-7.445,-14.3672,-0.56635,11,0,9,0.0929631,,,,confounded with completion
+density,p,0.5,BeamVNE-B4-Q0.5,CloudQC,decision_time,secondary,20,20,0.411815,0.85043,-0.438615,-0.472245,-0.410114,20,0,0,8.85746e-05,,,,
+density,p,0.5,BeamVNE-B4-Q0.5,GreedyDfs,completion,primary,20,17,100,54,46,35.4,55.45,17,3,0,0.000291332,0.00495265,25,True,
+density,p,0.5,BeamVNE-B4-Q0.5,GreedyDfs,wait_time,secondary,20,20,1.10893e+07,1.20122e+07,-922912,-3.0391e+06,1.02522e+06,11,0,9,0.654159,,,,confounded with completion
+density,p,0.5,BeamVNE-B4-Q0.5,GreedyDfs,communication_overhead,secondary,20,20,139.876,79.788,60.088,33.464,83.5425,3,0,17,0.0019443,,,,confounded with completion
+density,p,0.5,BeamVNE-B4-Q0.5,GreedyDfs,decision_time,secondary,20,20,0.411815,0.044445,0.36737,0.360745,0.37443,0,0,20,8.85746e-05,,,,
+density,p,0.5,BeamVNE-B4-Q0.5,Random,completion,primary,20,20,100,73.3,26.7,23.9,29.65,20,0,0,8.65839e-05,0.00210661,25,True,
+density,p,0.5,BeamVNE-B4-Q0.5,Random,wait_time,secondary,20,20,1.10893e+07,7.50818e+06,3.58111e+06,2.36536e+06,4.86313e+06,0,0,20,8.85746e-05,,,,confounded with completion
+density,p,0.5,BeamVNE-B4-Q0.5,Random,communication_overhead,secondary,20,20,139.876,92.363,47.513,41.6924,53.8325,0,0,20,8.85746e-05,,,,confounded with completion
+density,p,0.5,BeamVNE-B4-Q0.5,Random,decision_time,secondary,20,20,0.411815,0.08793,0.323885,0.29411,0.342425,0,0,20,8.85746e-05,,,,
+density,p,0.5,BeamVNE-B4-Q0.5,SoftIso,completion,primary,20,0,100,100,0,0,0,0,20,0,nan,nan,25,False,identical in all episodes
+density,p,0.5,BeamVNE-B4-Q0.5,SoftIso,wait_time,secondary,20,20,1.10893e+07,1.30428e+07,-1.9535e+06,-2.41444e+06,-1.47051e+06,20,0,0,8.85746e-05,,,,SoftIso value conditional on PYTHONHASHSEED=0
+density,p,0.5,BeamVNE-B4-Q0.5,SoftIso,communication_overhead,secondary,20,20,139.876,137.014,2.862,2.1645,3.604,0,0,20,8.85746e-05,,,,
+density,p,0.5,BeamVNE-B4-Q0.5,SoftIso,decision_time,secondary,20,20,0.411815,8.7415,-8.32969,-8.74224,-7.94921,20,0,0,8.85746e-05,,,,
+density,p,0.5,BeamVNE-B16-Q0.5,CloudQC,completion,primary,20,5,100,97.75,2.25,0.5,4.55,5,15,0,0.0431144,0.215572,25,False,
+density,p,0.5,BeamVNE-B16-Q0.5,CloudQC,wait_time,secondary,20,20,1.1463e+07,2.12682e+07,-9.80526e+06,-1.2471e+07,-7.21209e+06,20,0,0,8.85746e-05,,,,confounded with completion
+density,p,0.5,BeamVNE-B16-Q0.5,CloudQC,communication_overhead,secondary,20,20,138.54,147.321,-8.7805,-15.8205,-1.92145,12,0,8,0.0619528,,,,confounded with completion
+density,p,0.5,BeamVNE-B16-Q0.5,CloudQC,decision_time,secondary,20,20,1.42153,0.85043,0.571105,0.52552,0.620116,0,0,20,8.85746e-05,,,,
+density,p,0.5,BeamVNE-B16-Q0.5,GreedyDfs,completion,primary,20,17,100,54,46,35.4,55.45,17,3,0,0.000291332,0.00495265,25,True,
+density,p,0.5,BeamVNE-B16-Q0.5,GreedyDfs,wait_time,secondary,20,20,1.1463e+07,1.20122e+07,-549219,-2.66328e+06,1.40343e+06,11,0,9,0.881293,,,,confounded with completion
+density,p,0.5,BeamVNE-B16-Q0.5,GreedyDfs,communication_overhead,secondary,20,20,138.54,79.788,58.7525,32.1099,82.1873,3,0,17,0.00220197,,,,confounded with completion
+density,p,0.5,BeamVNE-B16-Q0.5,GreedyDfs,decision_time,secondary,20,20,1.42153,0.044445,1.37709,1.34526,1.41613,0,0,20,8.85746e-05,,,,
+density,p,0.5,BeamVNE-B16-Q0.5,Random,completion,primary,20,20,100,73.3,26.7,23.9,29.65,20,0,0,8.65839e-05,0.00210661,25,True,
+density,p,0.5,BeamVNE-B16-Q0.5,Random,wait_time,secondary,20,20,1.1463e+07,7.50818e+06,3.95481e+06,2.72816e+06,5.25241e+06,0,0,20,8.85746e-05,,,,confounded with completion
+density,p,0.5,BeamVNE-B16-Q0.5,Random,communication_overhead,secondary,20,20,138.54,92.363,46.1775,40.3067,52.6021,0,0,20,8.85746e-05,,,,confounded with completion
+density,p,0.5,BeamVNE-B16-Q0.5,Random,decision_time,secondary,20,20,1.42153,0.08793,1.3336,1.28832,1.37932,0,0,20,8.84492e-05,,,,
+density,p,0.5,BeamVNE-B16-Q0.5,SoftIso,completion,primary,20,0,100,100,0,0,0,0,20,0,nan,nan,25,False,identical in all episodes
+density,p,0.5,BeamVNE-B16-Q0.5,SoftIso,wait_time,secondary,20,20,1.1463e+07,1.30428e+07,-1.57981e+06,-2.03089e+06,-1.10916e+06,19,0,1,0.000120422,,,,SoftIso value conditional on PYTHONHASHSEED=0
+density,p,0.5,BeamVNE-B16-Q0.5,SoftIso,communication_overhead,secondary,20,20,138.54,137.014,1.5265,1.049,2.08951,0,0,20,8.84492e-05,,,,
+density,p,0.5,BeamVNE-B16-Q0.5,SoftIso,decision_time,secondary,20,20,1.42153,8.7415,-7.31996,-7.75237,-6.9155,20,0,0,8.85746e-05,,,,
+density,p,0.7,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,completion,primary,20,0,100,100,0,0,0,0,20,0,nan,nan,25,False,identical in all episodes
+density,p,0.7,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,wait_time,secondary,20,20,1.07413e+07,1.06515e+07,89816.5,59482.8,120808,2,0,18,0.000140134,,,,
+density,p,0.7,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,communication_overhead,secondary,20,20,139.633,138.682,0.952,0.5245,1.37301,3,0,17,0.000891803,,,,
+density,p,0.7,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,decision_time,secondary,20,20,0.487285,1.78196,-1.29468,-1.35884,-1.23868,20,0,0,8.85746e-05,,,,
+density,p,0.7,BeamVNE-B4-Q0.5,CloudQC,completion,primary,20,2,100,99.75,0.25,0,0.7,2,18,0,0.179712,0.359425,25,False,
+density,p,0.7,BeamVNE-B4-Q0.5,CloudQC,wait_time,secondary,20,20,1.07413e+07,2.31944e+07,-1.24531e+07,-1.54957e+07,-9.43361e+06,20,0,0,8.85746e-05,,,,
+density,p,0.7,BeamVNE-B4-Q0.5,CloudQC,communication_overhead,secondary,20,20,139.633,154.035,-14.401,-22.5341,-7.59193,16,0,4,0.00101779,,,,
+density,p,0.7,BeamVNE-B4-Q0.5,CloudQC,decision_time,secondary,20,20,0.487285,0.98649,-0.499205,-0.574026,-0.443845,20,0,0,8.85746e-05,,,,
+density,p,0.7,BeamVNE-B4-Q0.5,GreedyDfs,completion,primary,20,17,100,64.2,35.8,26.4,44.6,17,3,0,0.000291905,0.00495265,25,True,
+density,p,0.7,BeamVNE-B4-Q0.5,GreedyDfs,wait_time,secondary,20,20,1.07413e+07,1.80898e+07,-7.34844e+06,-1.07744e+07,-4.43495e+06,18,0,2,0.000140134,,,,confounded with completion
+density,p,0.7,BeamVNE-B4-Q0.5,GreedyDfs,communication_overhead,secondary,20,20,139.633,106.349,33.2845,7.69231,56.8737,4,0,16,0.0152401,,,,confounded with completion
+density,p,0.7,BeamVNE-B4-Q0.5,GreedyDfs,decision_time,secondary,20,20,0.487285,0.064155,0.42313,0.388038,0.448735,0,0,20,8.85746e-05,,,,
+density,p,0.7,BeamVNE-B4-Q0.5,Random,completion,primary,20,20,100,91.25,8.75,7.15,10.35,20,0,0,8.42644e-05,0.00210661,25,True,
+density,p,0.7,BeamVNE-B4-Q0.5,Random,wait_time,secondary,20,20,1.07413e+07,1.07329e+07,8459.94,-383491,420538,10,0,10,0.940481,,,,confounded with completion
+density,p,0.7,BeamVNE-B4-Q0.5,Random,communication_overhead,secondary,20,20,139.633,128.689,10.9445,7.20489,14.7811,2,0,18,0.000189012,,,,confounded with completion
+density,p,0.7,BeamVNE-B4-Q0.5,Random,decision_time,secondary,20,20,0.487285,0.104135,0.38315,0.354025,0.404485,0,0,20,8.85746e-05,,,,
+density,p,0.7,BeamVNE-B4-Q0.5,SoftIso,completion,primary,20,0,100,100,0,0,0,0,20,0,nan,nan,25,False,identical in all episodes
+density,p,0.7,BeamVNE-B4-Q0.5,SoftIso,wait_time,secondary,20,20,1.07413e+07,1.38924e+07,-3.15113e+06,-3.84235e+06,-2.41836e+06,20,0,0,8.85746e-05,,,,SoftIso value conditional on PYTHONHASHSEED=0
+density,p,0.7,BeamVNE-B4-Q0.5,SoftIso,communication_overhead,secondary,20,20,139.633,137.131,2.5025,1.8,3.21203,1,0,19,0.000103346,,,,
+density,p,0.7,BeamVNE-B4-Q0.5,SoftIso,decision_time,secondary,20,20,0.487285,6.28078,-5.79349,-7.88128,-4.13656,20,0,0,8.85746e-05,,,,
+density,p,0.7,BeamVNE-B16-Q0.5,CloudQC,completion,primary,20,2,100,99.75,0.25,0,0.7,2,18,0,0.179712,0.359425,25,False,
+density,p,0.7,BeamVNE-B16-Q0.5,CloudQC,wait_time,secondary,20,20,1.06515e+07,2.31944e+07,-1.25429e+07,-1.56135e+07,-9.49652e+06,20,0,0,8.85746e-05,,,,
+density,p,0.7,BeamVNE-B16-Q0.5,CloudQC,communication_overhead,secondary,20,20,138.682,154.035,-15.353,-23.5527,-8.44146,18,0,2,0.000449337,,,,
+density,p,0.7,BeamVNE-B16-Q0.5,CloudQC,decision_time,secondary,20,20,1.78196,0.98649,0.79547,0.681759,0.898656,0,0,20,8.85746e-05,,,,
+density,p,0.7,BeamVNE-B16-Q0.5,GreedyDfs,completion,primary,20,17,100,64.2,35.8,26.4,44.6,17,3,0,0.000291905,0.00495265,25,True,
+density,p,0.7,BeamVNE-B16-Q0.5,GreedyDfs,wait_time,secondary,20,20,1.06515e+07,1.80898e+07,-7.43826e+06,-1.0878e+07,-4.50711e+06,18,0,2,0.000140134,,,,confounded with completion
+density,p,0.7,BeamVNE-B16-Q0.5,GreedyDfs,communication_overhead,secondary,20,20,138.682,106.349,32.3325,6.81573,55.8393,4,0,16,0.0168809,,,,confounded with completion
+density,p,0.7,BeamVNE-B16-Q0.5,GreedyDfs,decision_time,secondary,20,20,1.78196,0.064155,1.71781,1.64002,1.80013,0,0,20,8.85746e-05,,,,
+density,p,0.7,BeamVNE-B16-Q0.5,Random,completion,primary,20,20,100,91.25,8.75,7.15,10.35,20,0,0,8.42644e-05,0.00210661,25,True,
+density,p,0.7,BeamVNE-B16-Q0.5,Random,wait_time,secondary,20,20,1.06515e+07,1.07329e+07,-81356.6,-456654,310138,13,0,7,0.455273,,,,confounded with completion
+density,p,0.7,BeamVNE-B16-Q0.5,Random,communication_overhead,secondary,20,20,138.682,128.689,9.9925,6.04548,13.9631,3,0,17,0.000516715,,,,confounded with completion
+density,p,0.7,BeamVNE-B16-Q0.5,Random,decision_time,secondary,20,20,1.78196,0.104135,1.67782,1.60602,1.75626,0,0,20,8.85746e-05,,,,
+density,p,0.7,BeamVNE-B16-Q0.5,SoftIso,completion,primary,20,0,100,100,0,0,0,0,20,0,nan,nan,25,False,identical in all episodes
+density,p,0.7,BeamVNE-B16-Q0.5,SoftIso,wait_time,secondary,20,20,1.06515e+07,1.38924e+07,-3.24095e+06,-3.95578e+06,-2.49013e+06,20,0,0,8.85746e-05,,,,SoftIso value conditional on PYTHONHASHSEED=0
+density,p,0.7,BeamVNE-B16-Q0.5,SoftIso,communication_overhead,secondary,20,20,138.682,137.131,1.5505,0.954988,2.22253,1,0,19,0.00021908,,,,
+density,p,0.7,BeamVNE-B16-Q0.5,SoftIso,decision_time,secondary,20,20,1.78196,6.28078,-4.49881,-6.58656,-2.83939,20,0,0,8.85746e-05,,,,
+density,p,0.9,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,completion,primary,20,0,100,100,0,0,0,0,20,0,nan,nan,25,False,identical in all episodes
+density,p,0.9,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,wait_time,secondary,20,20,1.13549e+07,1.14426e+07,-87690.2,-209784,35237.1,7,0,13,0.881293,,,,
+density,p,0.9,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,communication_overhead,secondary,20,20,139.376,138.218,1.1585,0.727488,1.62903,1,0,19,0.000189012,,,,
+density,p,0.9,BeamVNE-B4-Q0.5,BeamVNE-B16-Q0.5,decision_time,secondary,20,20,0.56263,2.00565,-1.44303,-1.48543,-1.40781,20,0,0,8.85746e-05,,,,
+density,p,0.9,BeamVNE-B4-Q0.5,CloudQC,completion,primary,20,0,100,100,0,0,0,0,20,0,nan,nan,25,False,identical in all episodes
+density,p,0.9,BeamVNE-B4-Q0.5,CloudQC,wait_time,secondary,20,20,1.13549e+07,2.75499e+07,-1.6195e+07,-1.98445e+07,-1.25375e+07,20,0,0,8.85746e-05,,,,
+density,p,0.9,BeamVNE-B4-Q0.5,CloudQC,communication_overhead,secondary,20,20,139.376,149.073,-9.6965,-14.7286,-5.21192,15,0,5,0.00249501,,,,
+density,p,0.9,BeamVNE-B4-Q0.5,CloudQC,decision_time,secondary,20,20,0.56263,1.01143,-0.448795,-0.463635,-0.43606,20,0,0,8.85746e-05,,,,
+density,p,0.9,BeamVNE-B4-Q0.5,GreedyDfs,completion,primary,20,9,100,81.95,18.05,8.65,28.25,9,11,0,0.00763244,0.068692,25,False,
+density,p,0.9,BeamVNE-B4-Q0.5,GreedyDfs,wait_time,secondary,20,20,1.13549e+07,2.96676e+07,-1.83126e+07,-2.4998e+07,-1.209e+07,19,0,1,0.000120422,,,,confounded with completion
+density,p,0.9,BeamVNE-B4-Q0.5,GreedyDfs,communication_overhead,secondary,20,20,139.376,155.699,-16.3225,-40.8346,9.91941,11,0,9,0.331723,,,,confounded with completion
+density,p,0.9,BeamVNE-B4-Q0.5,GreedyDfs,decision_time,secondary,20,20,0.56263,0.06257,0.50006,0.491895,0.508075,0,0,20,8.85746e-05,,,,
+density,p,0.9,BeamVNE-B4-Q0.5,Random,completion,primary,20,6,100,99.6,0.4,0.15,0.7,6,14,0,0.0231409,0.161987,25,False,
+density,p,0.9,BeamVNE-B4-Q0.5,Random,wait_time,secondary,20,20,1.13549e+07,1.25986e+07,-1.2437e+06,-1.79262e+06,-736362,19,0,1,0.000189012,,,,
+density,p,0.9,BeamVNE-B4-Q0.5,Random,communication_overhead,secondary,20,20,139.376,144.938,-5.561,-7.66802,-3.57999,19,0,1,0.000103346,,,,
+density,p,0.9,BeamVNE-B4-Q0.5,Random,decision_time,secondary,20,20,0.56263,0.13001,0.43262,0.408235,0.449255,0,0,20,8.85746e-05,,,,
+density,p,0.9,BeamVNE-B4-Q0.5,SoftIso,completion,primary,20,0,100,100,0,0,0,0,20,0,nan,nan,25,False,identical in all episodes
+density,p,0.9,BeamVNE-B4-Q0.5,SoftIso,wait_time,secondary,20,20,1.13549e+07,1.60818e+07,-4.72689e+06,-6.10995e+06,-3.43058e+06,20,0,0,8.85746e-05,,,,SoftIso value conditional on PYTHONHASHSEED=0
+density,p,0.9,BeamVNE-B4-Q0.5,SoftIso,communication_overhead,secondary,20,20,139.376,140.489,-1.1125,-3.61852,0.832538,9,0,11,0.627446,,,,
+density,p,0.9,BeamVNE-B4-Q0.5,SoftIso,decision_time,secondary,20,20,0.56263,47.2698,-46.7072,-56.09,-37.3111,20,0,0,8.85746e-05,,,,
+density,p,0.9,BeamVNE-B16-Q0.5,CloudQC,completion,primary,20,0,100,100,0,0,0,0,20,0,nan,nan,25,False,identical in all episodes
+density,p,0.9,BeamVNE-B16-Q0.5,CloudQC,wait_time,secondary,20,20,1.14426e+07,2.75499e+07,-1.61073e+07,-1.96929e+07,-1.25257e+07,20,0,0,8.85746e-05,,,,
+density,p,0.9,BeamVNE-B16-Q0.5,CloudQC,communication_overhead,secondary,20,20,138.218,149.073,-10.855,-16.1255,-6.16649,16,0,4,0.000779593,,,,
+density,p,0.9,BeamVNE-B16-Q0.5,CloudQC,decision_time,secondary,20,20,2.00565,1.01143,0.99423,0.958084,1.03624,0,0,20,8.85746e-05,,,,
+density,p,0.9,BeamVNE-B16-Q0.5,GreedyDfs,completion,primary,20,9,100,81.95,18.05,8.65,28.25,9,11,0,0.00763244,0.068692,25,False,
+density,p,0.9,BeamVNE-B16-Q0.5,GreedyDfs,wait_time,secondary,20,20,1.14426e+07,2.96676e+07,-1.8225e+07,-2.48926e+07,-1.20211e+07,19,0,1,0.000120422,,,,confounded with completion
+density,p,0.9,BeamVNE-B16-Q0.5,GreedyDfs,communication_overhead,secondary,20,20,138.218,155.699,-17.481,-42.0165,8.68806,11,0,9,0.331723,,,,confounded with completion
+density,p,0.9,BeamVNE-B16-Q0.5,GreedyDfs,decision_time,secondary,20,20,2.00565,0.06257,1.94308,1.90274,1.98984,0,0,20,8.85746e-05,,,,
+density,p,0.9,BeamVNE-B16-Q0.5,Random,completion,primary,20,6,100,99.6,0.4,0.15,0.7,6,14,0,0.0231409,0.161987,25,False,
+density,p,0.9,BeamVNE-B16-Q0.5,Random,wait_time,secondary,20,20,1.14426e+07,1.25986e+07,-1.15601e+06,-1.63291e+06,-712599,19,0,1,0.000162856,,,,
+density,p,0.9,BeamVNE-B16-Q0.5,Random,communication_overhead,secondary,20,20,138.218,144.938,-6.7195,-9.13502,-4.50597,20,0,0,8.84492e-05,,,,
+density,p,0.9,BeamVNE-B16-Q0.5,Random,decision_time,secondary,20,20,2.00565,0.13001,1.87565,1.83571,1.92221,0,0,20,8.85746e-05,,,,
+density,p,0.9,BeamVNE-B16-Q0.5,SoftIso,completion,primary,20,0,100,100,0,0,0,0,20,0,nan,nan,25,False,identical in all episodes
+density,p,0.9,BeamVNE-B16-Q0.5,SoftIso,wait_time,secondary,20,20,1.14426e+07,1.60818e+07,-4.6392e+06,-5.94465e+06,-3.39643e+06,20,0,0,8.85746e-05,,,,SoftIso value conditional on PYTHONHASHSEED=0
+density,p,0.9,BeamVNE-B16-Q0.5,SoftIso,communication_overhead,secondary,20,20,138.218,140.489,-2.271,-4.82355,-0.447988,12,0,8,0.0793217,,,,
+density,p,0.9,BeamVNE-B16-Q0.5,SoftIso,decision_time,secondary,20,20,2.00565,47.2698,-45.2641,-54.6493,-35.8779,20,0,0,8.85746e-05,,,,

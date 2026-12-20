@@ -11,9 +11,13 @@ Set the CONFIG block and run from the repository root:
 Start with EPISODES = 2. Both pairing checks must PASS before the full run is
 worth starting.
 
-Results land in paired/<model>/. Anything already there, and any result files
-left in the repository root, are moved to paired/archive/<timestamp>/ first,
-never deleted.
+RUN picks the scenario set. "lp" is the main run (LP-LR, LP-MR) and writes to
+paired/; "sp" adds the two small published scenarios (SP-LR, SP-MR) and writes
+to paired-sp/, so it never touches the main run's records.
+
+Results land in <folder>/<model>/. Anything already there, and any result
+files left in the repository root, are moved to <folder>/archive/<timestamp>/
+first, never deleted.
 """
 
 import datetime as dt
@@ -30,9 +34,17 @@ from pathlib import Path
 # directed is the model the three baselines were published with.
 MODELS = ["undirected", "directed"]
 
-# (N nodes, tasks per set, edge probability, batch size)
-SCENARIOS = [(10, 4, 0.3, 500),    # LP-LR
-             (20, 4, 0.9, 500)]    # LP-MR
+# Which scenario set to run: "lp" or "sp".
+RUN = "sp"
+
+# Output folder and (N nodes, tasks per set, edge probability, batch size)
+# for each scenario set.
+PRESETS = {
+    "lp": ("paired", [(10, 4, 0.3, 500),     # LP-LR
+                      (20, 4, 0.9, 500)]),   # LP-MR
+    "sp": ("paired-sp", [(10, 2, 0.3, 10),   # SP-LR
+                         (20, 2, 0.9, 10)]), # SP-MR
+}
 
 EPISODES = 50
 
@@ -83,6 +95,10 @@ def root_results(globs=RESULT_GLOBS):
 
 
 def main():
+    if RUN not in PRESETS:
+        raise SystemExit(f"RUN must be one of {sorted(PRESETS)}, got {RUN!r}")
+    folder, scenarios = PRESETS[RUN]
+    base = ROOT / folder
     for m in MODELS:
         if m not in ("undirected", "directed"):
             raise SystemExit(f"MODELS may hold only undirected or directed, got {m!r}")
@@ -90,10 +106,10 @@ def main():
         if not (ROOT / name).exists():
             raise SystemExit(f"{name} not found next to this script")
 
-    scen = ";".join(f"{n},{k},{p},{d}" for n, k, p, d in SCENARIOS)
+    scen = ";".join(f"{n},{k},{p},{d}" for n, k, p, d in scenarios)
     plan = jobs()
-    print(f"{len(MODELS)} model(s) x {len(plan)} job(s), {EPISODES} episode(s) "
-          f"per cell, scenarios {scen}")
+    print(f"RUN = {RUN}: {len(MODELS)} model(s) x {len(plan)} job(s), "
+          f"{EPISODES} episode(s) per cell, scenarios {scen}, output {base}")
     for m in MODELS:
         for label, extra in plan:
             print(f"  {m:10s} {label:18s} {extra}")
@@ -102,7 +118,7 @@ def main():
         return 0
 
     stamp = dt.datetime.now().strftime("%Y%m%d-%H%M%S")
-    archive = ROOT / "paired" / "archive" / stamp
+    archive = base / "archive" / stamp
 
     stale = root_results()
     if stale:
@@ -110,13 +126,13 @@ def main():
         print(f"moved {len(stale)} result file(s) from the repository root to "
               f"{archive / 'root'}")
 
-    log_path = ROOT / "paired" / f"run-{stamp}.log"
+    log_path = base / f"run-{stamp}.log"
     log_path.parent.mkdir(parents=True, exist_ok=True)
     verdicts = {}
     start = time.time()
 
     for model in MODELS:
-        outdir = ROOT / "paired" / model
+        outdir = base / model
         old = [f for f in outdir.glob("*") if f.is_file()] if outdir.exists() else []
         if old:
             move_all(old, archive / model)

@@ -13,6 +13,11 @@ Run from the repository root:
 
     python analyse-paired.py
 
+RUN picks the scenario set: "lp" reads paired/ and writes paired-analysis/;
+"sp" reads paired-sp/ and writes paired-sp-analysis/. The analysis is the same
+for both. The SP scenarios were added after the LP results were known, so
+their results are reported as an extension of the plan, not part of it.
+
 Reads PAIRED_DIR/undirected, PAIRED_DIR/directed and the as-published records
 in REF_DIR, and writes CSV tables and gates.txt to OUT_DIR. Stops with a
 message if any gate fails.
@@ -29,16 +34,23 @@ import numpy as np
 from scipy import stats
 
 # ---------------------------------------------------------------- settings
-PAIRED_DIR = "paired"          # holds undirected/ and directed/
+RUN = "sp"                     # "lp" or "sp"
+PRESETS = {
+    "lp": ("paired", "paired-analysis",
+           {"LP-LR": "10n_4t_0.3p_500b", "LP-MR": "20n_4t_0.9p_500b"}),
+    "sp": ("paired-sp", "paired-sp-analysis",
+           {"SP-LR": "10n_2t_0.3p_10b", "SP-MR": "20n_2t_0.9p_10b"}),
+}
+if RUN not in PRESETS:
+    raise SystemExit(f"analyse-paired: RUN must be one of {sorted(PRESETS)}, got {RUN!r}")
+PAIRED_DIR, OUT_DIR, SCENARIOS = PRESETS[RUN]   # PAIRED_DIR holds undirected/ and directed/
 REF_DIR = "results_final"      # as-published records (reset, 50 episodes)
-OUT_DIR = "paired-analysis"
 EPISODES = 50
 N_BOOT = 10000                 # paired bootstrap resamples over episodes
 BOOT_SEED = 22
 ALPHA = 0.05
 CONFOUND_POINTS = 1.0          # completion gap, in points, above which totals
                                # are flagged as confounded with completion
-SCENARIOS = {"LP-LR": "10n_4t_0.3p_500b", "LP-MR": "20n_4t_0.9p_500b"}
 MODELS = ["undirected", "directed"]
 PUBLISHED = ["SoftIso", "CloudQC", "GreedyDfs", "Random"]
 BEAMVNE = [f"BeamVNE-B{b}-Q{q}" for b in (4, 8, 16) for q in ("0.0", "0.5")]

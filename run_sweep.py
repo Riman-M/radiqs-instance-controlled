@@ -7,8 +7,14 @@ Set the flags in the CONFIG block below and run it directly:
 No command-line arguments and no shell script. By default it runs all three
 sweeps back to back, so there is nothing to edit between them.
 
-Results land in sweeps/<name>/ as agg_*.jsonl, one file per policy per cell,
-one JSON record per episode. Zip the whole sweeps/ folder when it finishes.
+Results land in sweeps/<name>/ (INSTANCES = "published") or
+sweeps-paired/<name>/ (INSTANCES = "paired") as agg_*.jsonl and rngcheck_*.csv,
+one file per policy per cell, one JSON record per episode.
+
+INSTANCES = "paired" builds every episode's instance from one seed, gives every
+policy the same workflow graphs (WORKFLOW_GRAPH), fixes Python's hash seed, and
+checks the pairing of each sweep with check-pairing.py when it finishes. The
+published-mode records in sweeps/ are left untouched.
 
 Each cell runs as its own subprocess, so one failure or timeout cannot take the
 rest of the run with it, and the run continues from where it was if you stop it
@@ -26,9 +32,18 @@ from pathlib import Path
 
 # ===================== CONFIG =====================
 
-# Which sweeps to run, in order. All three by default. Narrow it to a single
-# name, e.g. WHICH = ["density"], to run just one.
-WHICH = ["size", "softiso", "density"]
+# "published" reproduces the original sweeps in sweeps/. "paired" runs every
+# policy on identical instances and writes to sweeps-paired/.
+INSTANCES = "paired"
+
+# Workflow model for every policy under INSTANCES = "paired". Ignored otherwise.
+WORKFLOW_GRAPH = "undirected"
+
+# Which sweeps to run, in order. Narrow it to a single name, e.g.
+# WHICH = ["density"], to run just one. The softiso sweep times SoftIso alone at
+# k = 4, 5, 6 and compares it with no other policy, so the paired run leaves it
+# out.
+WHICH = ["size", "density"]
 
 # Skip any cell whose output file already exists, so a stopped run can be
 # restarted without repeating finished cells. Set False to force a rerun.
@@ -48,6 +63,8 @@ DRY_RUN = False
 # ===================================================
 
 ROOT = Path(__file__).resolve().parent
+OUT = ROOT / ("sweeps-paired" if INSTANCES == "paired" else "sweeps")
+CHECK = "check-pairing.py"
 BASELINES = "SoftIso,CloudQC,GreedyDfs,Random"
 BEAM = [(4, 0.5), (16, 0.5)]          # (beam width, queue weight)
 
@@ -117,6 +134,12 @@ def run_cell(cell, algos, extra, episodes, timeout, outdir):
     # may still pick the console code page for other streams, and on Windows
     # the parent would then have to guess.
     env["PYTHONIOENCODING"] = "utf-8"
+    env["INSTANCES"] = INSTANCES
+    if INSTANCES == "paired":
+        env["WORKFLOW_GRAPH"] = WORKFLOW_GRAPH
+        # Python randomises string hashes per process, which changes SoftIso's
+        # choice among equal-cost mappings. Fixing it makes a rerun repeatable.
+        env["PYTHONHASHSEED"] = "0"
     env.update(extra)
 
     tag = f"{n}n_{k}t_{rho}p_{batch}b_{algos.split(',')[0]}"
@@ -158,6 +181,15 @@ def run_cell(cell, algos, extra, episodes, timeout, outdir):
 
 
 def main():
+    if INSTANCES not in ("published", "paired"):
+        print(f"INSTANCES must be published or paired; got {INSTANCES!r}")
+        return 2
+    if INSTANCES == "paired" and WORKFLOW_GRAPH not in ("undirected", "directed"):
+        print(f"WORKFLOW_GRAPH must be undirected or directed; got {WORKFLOW_GRAPH!r}")
+        return 2
+    if INSTANCES == "paired" and not (ROOT / CHECK).exists():
+        print(f"{CHECK} not found next to this script")
+        return 2
     names = [WHICH] if isinstance(WHICH, str) else list(WHICH)
     bad = [w for w in names if w not in ("size", "softiso", "density")]
     if bad:
@@ -166,12 +198,15 @@ def main():
 
     plan = []
     for name in names:
-        outdir = ROOT / "sweeps" / name
+        outdir = OUT / name
         outdir.mkdir(parents=True, exist_ok=True)
         plan.append((name, outdir, build_jobs(name)))
 
     total = sum(len(j) for _, _, j in plan)
-    print(f"plan: {' then '.join(names)}  ({total} cells, run one at a time)")
+    mode = (f"paired, {WORKFLOW_GRAPH} workflows" if INSTANCES == "paired"
+            else "published")
+    print(f"plan: {' then '.join(names)}  ({total} cells, run one at a time, "
+          f"{mode}, output {OUT})")
     for name, outdir, jobs in plan:
         print(f"\n  {name} -> {outdir}  ({len(jobs)} cells)")
         for cell, algos, extra, eps, tmo in jobs:
@@ -184,12 +219,13 @@ def main():
     # left in the working directory from an earlier run would be appended to
     # and silently mixed into this one. They are moved, never deleted: the
     # rngcheck files carry the substrate hashes the pairing analysis rests on.
-    stale = list(ROOT.glob("agg_*.jsonl")) + list(ROOT.glob("rngcheck_*.csv"))
+    stale = (list(ROOT.glob("agg_*.jsonl")) + list(ROOT.glob("rngcheck_*.csv"))
+             + list(ROOT.glob("sweep_manifest_*.csv")))
     if stale:
-        staledir = ROOT / "sweeps" / "stale"
+        staledir = OUT / "stale"
         staledir.mkdir(parents=True, exist_ok=True)
         print(f"\n{len(stale)} stale output file(s) in the working directory; "
-              f"moving them to sweeps/stale/ before starting (not deleting)")
+              f"moving them to {staledir} before starting (not deleting)")
         for f in stale:
             target = staledir / f.name
             if target.exists():
@@ -198,6 +234,7 @@ def main():
 
     start = time.time()
     tally = {"ok": 0, "skipped": 0, "other": 0}
+    verdicts = {}
     for name, outdir, jobs in plan:
         print(f"\n===== {name} =====", flush=True)
         for cell, algos, extra, eps, tmo in jobs:
@@ -209,13 +246,37 @@ def main():
             r = run_cell(cell, algos, extra, eps, tmo, outdir)
             tally["ok" if r == "ok" else "other"] += 1
 
+        # The evaluator appends every cell's status line to one manifest per
+        # tag in the repository root; keep it with the sweep it describes.
+        for f in ROOT.glob("sweep_manifest_*.csv"):
+            target = outdir / f.name
+            if target.exists():
+                with open(target, "a", encoding="utf-8") as dst:
+                    dst.write(f.read_text(encoding="utf-8"))
+                f.unlink()
+            else:
+                shutil.move(str(f), str(target))
+
+        if INSTANCES == "paired":
+            print(f"\n=== pairing check: {outdir} ===", flush=True)
+            chk = subprocess.run([sys.executable, CHECK, str(outdir)],
+                                 cwd=str(ROOT), capture_output=True, text=True,
+                                 encoding="utf-8", errors="replace")
+            sys.stdout.write(chk.stdout)
+            sys.stdout.write(chk.stderr)
+            verdicts[name] = "PASS" if chk.returncode == 0 else "FAIL"
+
     print(f"\nall sweeps finished in {(time.time()-start)/60:.1f} min; "
           f"{tally['ok']} ok, {tally['skipped']} skipped, "
           f"{tally['other']} not ok")
     if tally["other"]:
         print("  a TIMEOUT on the SoftIso k=6 cell is expected and is itself "
               "a datapoint; check FAILED_*.log for anything else")
-    print("\nzip the sweeps/ folder and send it")
+    for name, v in verdicts.items():
+        print(f"  {v}  pairing, {name}")
+    print(f"\nzip the {OUT.name}/ folder and send it")
+    if any(v != "PASS" for v in verdicts.values()):
+        return 1
     return 0
 
 

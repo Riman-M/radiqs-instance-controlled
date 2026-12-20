@@ -64,4 +64,8 @@ sweeps/stale/**
 !regression/**
 !qdataset/qd-generation/new/*.csv
 !natprobe_*.csv
+!paired-sp/**
+!paired-sp-analysis/**
+!sweeps-paired/**
+sweeps-paired/stale/**
 *.log

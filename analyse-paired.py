@@ -220,14 +220,18 @@ def paired(a, b, higher_better):
     else:
         s = np.sign(d) if higher_better else -np.sign(d)
         better, tied, worse = int((s > 0).sum()), int((s == 0).sum()), int((s < 0).sum())
-    if np.all(d == 0):
+    # Zero differences are dropped first, then the normal approximation is
+    # used. Naming the method keeps p the same across scipy versions: older
+    # versions pick the exact test when no zeros remain, newer ones do not.
+    nonzero = d[d != 0]
+    if len(nonzero) == 0:
         p, note = float("nan"), "identical in all episodes"
     else:
-        p, note = float(stats.wilcoxon(d, zero_method="wilcox",
+        p, note = float(stats.wilcoxon(nonzero, method="approx",
                                        alternative="two-sided").pvalue), ""
-    return dict(n=n, mean_a=a.mean(), mean_b=b.mean(), mean_diff=d.mean(),
-                ci_low=lo, ci_high=hi, a_better=better, tied=tied, a_worse=worse,
-                p=p, note=note)
+    return dict(n=n, n_nonzero=len(nonzero), mean_a=a.mean(), mean_b=b.mean(),
+                mean_diff=d.mean(), ci_low=lo, ci_high=hi, a_better=better,
+                tied=tied, a_worse=worse, p=p, note=note)
 
 
 def holm(rows):
@@ -318,7 +322,7 @@ def main():
     write_csv(os.path.join(OUT_DIR, "policy-means.csv"), means, mcols)
 
     cols = ["question", "scenario", "model", "a", "b", "metric", "role", "n",
-            "mean_a", "mean_b", "mean_diff", "ci_low", "ci_high", "a_better",
+            "n_nonzero", "mean_a", "mean_b", "mean_diff", "ci_low", "ci_high", "a_better",
             "tied", "a_worse", "p", "p_holm", "holm_m", "significant", "note"]
     allrows = []
 

@@ -1,0 +1,19 @@
+PASS checks\order\forward\summary.csv has 56 rows
+PASS checks\order\reverse\summary.csv has 56 rows
+PASS checks\single\forward\summary.csv has 56 rows
+PASS checks\lottery-seeded-a\seed-0\summary.csv has 8 rows
+PASS checks\lottery-seeded-a\seed-1\summary.csv has 8 rows
+PASS checks\lottery-seeded-a\seed-2\summary.csv has 8 rows
+PASS checks\lottery-seeded-a\seed-3\summary.csv has 8 rows
+PASS checks\lottery-seeded-a\seed-4\summary.csv has 8 rows
+PASS checks\lottery-seeded-b\seed-0\summary.csv has 8 rows
+PASS checks\lottery-seeded-b\seed-1\summary.csv has 8 rows
+PASS checks\lottery-seeded-b\seed-2\summary.csv has 8 rows
+PASS checks\lottery-seeded-b\seed-3\summary.csv has 8 rows
+PASS checks\lottery-seeded-b\seed-4\summary.csv has 8 rows
+PASS checks\lottery-unseeded\run-1\summary.csv has 8 rows
+PASS checks\lottery-unseeded\run-2\summary.csv has 8 rows
+PASS checks\lottery-unseeded\run-3\summary.csv has 8 rows
+PASS checks\lottery-unseeded\run-4\summary.csv has 8 rows
+PASS checks\lottery-unseeded\run-5\summary.csv has 8 rows
+PASS check runner reproduces the released aggregate in 56 experiments (largest relative difference 3.95e-15)

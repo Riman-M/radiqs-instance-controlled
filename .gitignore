@@ -70,4 +70,5 @@ sweeps/stale/**
 sweeps-paired/stale/**
 !sweeps-paired-analysis/**
 !archive/20261010-173405/**
+iquantum-case/checks/**/*.log
 *.log

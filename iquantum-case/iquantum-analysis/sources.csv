@@ -1,0 +1,7 @@
+source,check,result
+1 shared streams and state,"instance fingerprint per (condition, dataset) across all passes",8 of 8 cells have one fingerprint
+1 shared streams and state,forward against reverse policy order in one JVM,56 of 56 experiments identical task by task
+1 shared streams and state,seeded Lottery repeated in a second JVM,40 of 40 experiments identical task by task
+4 scenarios too small to separate,deterministic policy pairs with equal makespan or mean wait,8 of 336 pairs tie
+4 scenarios too small to separate,nearest deterministic policy inside the unseeded Lottery range,5 of 16 cells
+5 process-dependent tie-breaking,second JVM against first,56 of 56 experiments identical task by task

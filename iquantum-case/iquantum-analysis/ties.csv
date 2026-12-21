@@ -1,0 +1,9 @@
+scenario,dataset,metric,policy_a,policy_b,value
+no_stress,Set01,makespan,QCLAR,QCLAAR,56938.84
+no_stress,Set01,avg_waiting_time,QCLAR,QCLAAR,20670.8448803132
+no_stress,Set02,makespan,QCLAR,QCLAAR,469156.98
+no_stress,Set02,avg_waiting_time,QCLAR,QCLAAR,179791.28217594375
+stress,Set01,makespan,QCLAR,QCLAAR,261795.09999999998
+stress,Set01,avg_waiting_time,QCLAR,QCLAAR,56461.128288590604
+stress,Set02,makespan,QCLAR,QCLAAR,2606122.97
+stress,Set02,avg_waiting_time,QCLAR,QCLAAR,629124.8843843773

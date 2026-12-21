@@ -1,74 +1,57 @@
-# Python
+# ---- Python and build output ----
+__pycache__/
 *.pyc
 *.pyo
-__pycache__/
-
-# SimPy
-.env
-.env.bak
-.env.*.bak
-.env.bak.*
-.env.tmp
-.env~*
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-# IDE
-.vscode/
-.idea/
-*.code-workspace
-
-# Logs
-*.log
-logs/
-
-# Dependency directories
-venv/
-env/
-env.bak/
-env.tmp/
-env~*/
-env.local/
-env.development.local/
-env.test.local/
-env.production.local/
-
-# Compiled files
 *.pyd
 *.so
 *.dll
 *.exe
 
-# Miscellaneous
+# ---- Environments ----
+.env
+.env.*
+.env~*
+venv/
+env/
+env.*/
+env~*/
+
+# ---- Editors and system files ----
+.vscode/
+.idea/
+*.code-workspace
 *.DS_Store
 Thumbs.db
 
-# QASM files
+# ---- Generated data: ignored by default ----
 *.qasm
-
-#Results/Data
 *.json
+*.jsonl
 *.pkl
 *.csv
-*.jsonl
 *.zip
 
-# Results released with the paper
+# ---- Results released with the paper (tracked) ----
 !results_final/**
 !sweeps/**
-sweeps/stale/**
 !paired/**
 !paired-analysis/**
-!regression/**
-!qdataset/qd-generation/new/*.csv
-!natprobe_*.csv
 !paired-sp/**
 !paired-sp-analysis/**
 !sweeps-paired/**
-sweeps-paired/stale/**
 !sweeps-paired-analysis/**
+!regression/**
+!hashseed/**
+!hashseed-analysis/**
+!iquantum-case/**
 !archive/20261010-173405/**
-iquantum-case/checks/**/*.log
+!qdataset/qd-generation/new/*.csv
+!natprobe_*.csv
+
+# ---- Stale runs inside released folders ----
+sweeps/stale/**
+sweeps-paired/stale/**
+
+# ---- Logs: never tracked, also inside the folders above (keep last) ----
 *.log
+logs/

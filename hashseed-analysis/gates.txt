@@ -1,0 +1,4 @@
+PASS  H1, H2  LP-LR: 10 seed(s), 50 episodes each, same instances as the main paired run
+PASS  H3  LP-LR: seed 0 matches the main run on every field except decision_time
+PASS  H1, H2  LP-MR: 10 seed(s), 50 episodes each, same instances as the main paired run
+PASS  H3  LP-MR: seed 0 matches the main run on every field except decision_time

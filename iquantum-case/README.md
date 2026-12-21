@@ -1,6 +1,6 @@
 # iQuantum case study
 
-This folder holds the second case study of the paper (Section 3.6 and Supplementary Section S7): the five checks applied to the iQuantum harness of our earlier routing study.
+This folder holds the second case study of the paper (Section 3.6 and Supplementary Section S4): the five checks applied to the iQuantum harness of our earlier routing study.
 
 ## Contents
 

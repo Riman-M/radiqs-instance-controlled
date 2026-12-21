@@ -12,7 +12,7 @@ Writes into figures/, each as .pdf with a .png preview at 400 dpi:
     fig-density-paired    density sweep, completion and decision time
     fig-parameters-paired beam width and queue weight, LP-LR and LP-MR
     fig-wait-paired       waiting time against processors used, LP-LR and LP-MR
-    fig-share-paired      SoftIso's lead as published and on equal terms
+    fig-share-paired      SoftIso's lead as released and on equal terms
 
 The last one reads paired-analysis/asymmetry.csv, written by analyse-paired.py.
 
@@ -312,7 +312,7 @@ def fig_wait():
 
 
 # ===========================================================================
-# SoftIso's lead over each baseline, as published and on equal terms
+# SoftIso's lead over each baseline, as released and on equal terms
 # ===========================================================================
 def fig_share():
     path = ROOT / "paired-analysis" / "asymmetry.csv"
@@ -330,7 +330,7 @@ def fig_share():
             pub, pl, ph = float(r["gap_as_published"]), float(r["gap_pub_low"]), float(r["gap_pub_high"])
             eq, el, eh = float(r["gap_equal_undirected"]), float(r["gap_eq_low"]), float(r["gap_eq_high"])
             share = r["share_from_asymmetry"]
-            print(f"  {scen} {base:10s} as published {pub:6.2f} [{pl:.2f}, {ph:.2f}]"
+            print(f"  {scen} {base:10s} as released {pub:6.2f} [{pl:.2f}, {ph:.2f}]"
                   f"  equal terms {eq:6.2f} [{el:.2f}, {eh:.2f}]  share {share or 'undefined'}")
             ax.plot([eq, pub], [y, y], color="#c3c2b7", lw=2.0, zorder=1)
             ax.errorbar(pub, y, xerr=[[pub - pl], [ph - pub]], fmt="o", color=COLOR[base],
@@ -349,7 +349,7 @@ def fig_share():
     axes[0].set_ylim(-0.6, len(BASELINES) - 0.4)
     from matplotlib.lines import Line2D
     keys = [Line2D([], [], ls="none", marker="o", color=MUTED, markerfacecolor="white",
-                   label="As published"),
+                   label="As released"),
             Line2D([], [], ls="none", marker="o", color=MUTED, label="Equal terms")]
     axes[1].legend(handles=keys, loc="lower right", fontsize=7)
     fig.tight_layout(w_pad=1.2)

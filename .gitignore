@@ -55,3 +55,6 @@ sweeps-paired/stale/**
 # ---- Logs: never tracked, also inside the folders above (keep last) ----
 *.log
 logs/
+
+# ---- Paper: never tracked, also inside the folders above (keep last) ----
+paper/
